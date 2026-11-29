@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.2.1/TEDDY-Setup-1.2.1.exe",
-  "sha256": "41a07eb12ddcf7b0b3923154196a7631778e81b1cb0b9552b60c15ba173d6768",
-  "size": 127355134,
-  "notes": "켤 때마다 새 버전을 확인하고 [예]로 바로 업데이트해요. 자동 다운로드가 안 되면 홈페이지로 안내해요."
+  "version": "1.2.2",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.2.2/TEDDY-Setup-1.2.2.exe",
+  "sha256": "9a3befc66c48e45731a30e764d6794df18129ef7bd41f07652a58b4bdd9c45b7",
+  "size": 127356561,
+  "notes": "창 닫기를 X로 통일하고, 설정 창을 열 때의 버벅임을 고쳤어요."
 }
