@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.2.0/TEDDY-Setup-1.2.0.exe",
-  "sha256": "ea7d6a006393da1d3356343f09255920d0109134b6062a7946c8bd54ce877428",
-  "size": 127355381,
-  "notes": "테디 AI(일정 파일 등록·계획 초안), 업무 시작, 일정 알림, AI 연결 한 번으로"
+  "version": "1.2.1",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.2.1/TEDDY-Setup-1.2.1.exe",
+  "sha256": "41a07eb12ddcf7b0b3923154196a7631778e81b1cb0b9552b60c15ba173d6768",
+  "size": 127355134,
+  "notes": "켤 때마다 새 버전을 확인하고 [예]로 바로 업데이트해요. 자동 다운로드가 안 되면 홈페이지로 안내해요."
 }
