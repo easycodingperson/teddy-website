@@ -373,3 +373,18 @@ kbd { border: 1px solid #a6a795; border-bottom-width: 2px; border-radius: 3px; p
 @media(max-width:600px) {
   .install-steps li { padding-left:0 }.install-steps li::before { width:30px; height:30px; top:22px }.install-steps h3 { padding-left:40px; min-height:30px; line-height:1.45 }
 }
+
+/* 다운로드 페이지: 새 버전에서 달라진 점 */
+.whatsnew { margin:32px 0 8px; padding:26px 28px 24px; background:var(--white); border:1px solid var(--line); border-radius:18px }
+.whatsnew h2 { font-size:clamp(1.5rem,2.4vw,2rem); margin:0 0 6px }
+.whatsnew-lead { color:var(--muted); margin:0 0 18px }
+.release-notes { display:grid; gap:14px }
+.release-note { padding:14px 18px; border-left:4px solid var(--line); background:var(--paper); border-radius:0 12px 12px 0 }
+.release-note.latest { border-left-color:var(--blue); background:#eef1fb }
+.release-note h3 { font-size:1.15rem; letter-spacing:-.03em; margin:0 0 6px; display:flex; align-items:baseline; gap:10px; flex-wrap:wrap }
+.release-note h3 span { font-size:.88rem; font-weight:500; color:var(--muted); letter-spacing:0 }
+.release-note ul { margin:0; padding-left:1.2em }
+.release-note li + li { margin-top:4px }
+.release-note b { color:var(--blue) }
+/* TEDDY 업데이트 창에서 온 경우: 달라진 점을 눈에 띄게 */
+.from-update .whatsnew { border:2px solid var(--blue); box-shadow:0 8px 24px rgba(35,60,150,.08) }
