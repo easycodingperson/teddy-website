@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.2.3/TEDDY-Setup-1.2.3.exe",
-  "sha256": "15b059749870b1cdc886cd97886b34494408a39b3f8dd753ef78fdeb67d0c6e0",
-  "size": 127355543,
-  "notes": "업데이트 안내창 문구를 다듬었어요."
+  "version": "1.2.4",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.2.4/TEDDY-Setup-1.2.4.exe",
+  "sha256": "db1aa2be1123e0a1d13b6603bfe90a295f4283b89b89d27d7592620948277f87",
+  "size": 127357393,
+  "notes": "Brity에 로그인되어 있는데도 쪽지를 가져오지 못하던 문제를 고쳤어요."
 }
