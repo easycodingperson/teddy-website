@@ -11,8 +11,12 @@ if (autoStart) {
   history.replaceState(history.state, "", location.pathname);
   const installer = document.getElementById("installer");
   const help = document.getElementById("download-help");
+  // 평소에는 숨겨 둔 안내 줄을, 다운로드가 시작된 경우에만 보여 준다
+  help.hidden = false;
   if (fromUpdate) {
     document.body.classList.add("from-update");
+    // 업데이트 창에서 왔으면 달라진 점을 펼친 채로 보여 준다(평소에는 접혀 있다)
+    document.getElementById("whatsnew-box").open = true;
     document.getElementById("guide-title").textContent = "TEDDY 새 버전 받기";
     document.title = "TEDDY 새 버전 받기";
     help.textContent = "새 버전 설치 파일을 받고 있어요. 다운로드가 시작되지 않으면 아래 단추를 눌러 주세요. 설치하면 기존 일정과 설정은 그대로 이어져요.";
