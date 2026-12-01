@@ -330,8 +330,8 @@ kbd { border: 1px solid #a6a795; border-bottom-width: 2px; border-radius: 3px; p
 .browser-note { display:grid; grid-template-columns:24px minmax(0,1fr); gap:2px 12px; align-items:center; margin:0; padding:12px 16px; border-inline-start:3px solid #ad751f; border-radius:0 8px 8px 0; background:#fbefd4; line-height:1.5; word-break:keep-all }
 .browser-note::before { content:""; grid-row:span 2; width:24px; height:24px; background:url("media/chrome-logo.png") center / contain no-repeat }
 .browser-note strong { font-size:1.06rem }
-.browser-note span { grid-column:2; color:#513e27; font-size:1rem }
-.browser-note b { color:#743f12; font-weight:750 }
+.browser-note span { grid-column:2; color:#a02625; font-size:1rem }
+.browser-note b { font-weight:750 }
 @media (max-width:600px) { .download-actions { flex-direction:column; align-items:flex-start } .browser-note { order:-1 } }
 .guide-intro .file-meta { color:var(--muted); font-size:.92rem }
 .steps-heading { font-size:clamp(1.65rem,3.2vw,2.25rem); line-height:1.25; letter-spacing:-.045em; color:#254932; margin:0; padding:24px 0 }
@@ -344,7 +344,7 @@ kbd { border: 1px solid #a6a795; border-bottom-width: 2px; border-radius: 3px; p
 .step-figure { margin:18px 0 0; width:min(100%,660px) }
 .step-figure img { width:100%; height:auto; background:#edece3; border:1px solid #cfcec2; border-radius:8px }
 .protection-shot svg { display:block; width:100%; height:auto }
-.step-figure figcaption { margin-top:6px }
+.step-figure figcaption { margin-top:8px; font-size:1.2rem; line-height:1.55 }
 .installer-preview { padding:clamp(10px,2vw,20px); border:1px solid #cfcec2; border-radius:8px; background:#f0f1ea }
 .installer-window { padding:clamp(12px,2vw,21px); border:1px solid #b9c7d3; border-radius:9px; background:#fcfdfe }
 .installer-folder { display:flex; align-items:center; gap:12px; padding-bottom:12px; border-bottom:1px solid #d0d8df; font-size:clamp(1.2rem,2.1vw,1.75rem); font-weight:750 }
