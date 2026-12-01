@@ -1,7 +1,7 @@
 {
-  "version": "1.3.2",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.3.2/TEDDY-Setup-1.3.2.exe",
-  "sha256": "c21279ac8cec715ec308e2e9bb7ea42b7fbb1dada4d0ba872d14aed1b8ba7271",
-  "size": 127369123,
-  "notes": "AI를 연결하지 않았을 때 [테디 AI]·[업무 시작]에서 바로 알려 주고, 원본 메시지 첨부 표시를 정리했어요."
+  "version": "1.3.3",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.3.3/TEDDY-Setup-1.3.3.exe",
+  "sha256": "a153e38bf56dbf5184e198a62dacbeca0f8cf5d8caa01d41bb2c1e9570ac8121",
+  "size": 127372230,
+  "notes": "자동 업데이트가 설치 파일을 실행하지 못하던 문제를 고치고, 문제가 생기면 오류 메시지를 창으로 알려 드려요."
 }
