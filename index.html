@@ -13,6 +13,7 @@
   <meta property="og:description" content="Brity 쪽지 속 마감을 내 달력으로. 쪽지 분류 예시와 Windows 설치 파일을 확인하세요.">
   <meta property="og:image" content="https://easycodingperson.github.io/teddy-website/share.jpg"><meta name="twitter:card" content="summary_large_image">
   <script src="site.js" defer></script>
+  <script src="context-menu.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#top">본문으로 건너뛰기</a>
@@ -33,7 +34,7 @@
 <section class="hero-ground" aria-labelledby="hero-title">
   <img class="hero-banner" src="media/banner.webp" width="2172" height="724" alt="초록색 노트 위에 앉은 곰돌이와 탁상 달력" fetchpriority="high">
   <div class="hero wrap"><div class="hero-copy">
-    <p class="audience"><span aria-hidden="true"></span>경기도교육청 소속 교원 및 직원을 위한 교육업무 비서</p>
+    <p class="audience"><img src="media/goe-logo.png" alt="경기도교육청">경기도교육청 소속 교원 및 직원을 위한 교육업무 비서</p>
     <h1 id="hero-title">쪽지 속 마감을,<br><em>내 달력으로.</em></h1>
     <p class="lead">TEDDY가 Brity 메신저 쪽지에서 할 일과 날짜를 찾아요. 제출할 서류부터 답장할 쪽지까지, 한곳에서 챙기세요.</p>
     <div class="buttons">
@@ -126,8 +127,8 @@
 </div></section>
 <section class="section wrap" id="features" aria-labelledby="feature-title">
   <div class="section-head"><div><p class="section-label">화면 구성</p><h2 id="feature-title">내 일정 옆에, 원본 쪽지.</h2></div></div>
-  <figure class="app-screen"><a href="teddy-calendar.webp" aria-label="TEDDY 달력 화면 크게 보기"><img src="teddy-calendar.webp" width="1600" height="900" loading="lazy" alt="11월 19일 15시 30분 학년 협의회가 선택된 TEDDY. 왼쪽 할 일 목록, 가운데 월간 달력, 오른쪽 일정 편집과 원본 쪽지가 보인다."></a>
-      <figcaption><span>TEDDY 프로그램 화면 · 예시 데이터</span><a href="teddy-calendar.webp">크게 보기</a></figcaption>
+  <figure class="app-screen"><div><img src="teddy-calendar.webp" width="1600" height="900" loading="lazy" alt="11월 19일 15시 30분 학년 협의회가 선택된 TEDDY. 왼쪽 할 일 목록, 가운데 월간 달력, 오른쪽 일정 편집과 원본 쪽지가 보인다."></div>
+      <figcaption><span>TEDDY 프로그램 화면 · 예시 데이터</span></figcaption>
     </figure>
   <dl class="feature-list">
     <div><dt>오늘의 대시보드</dt><dd>지난 미완료 일정과 오늘 마감, 다가오는 일정을 나란히 확인하세요.</dd></div>
@@ -159,7 +160,7 @@
       <p class="section-label">AI 앱 연결</p>
       <h2 id="ai-agent-title">AI에게 말하면,<br>달력에 들어와요</h2>
       <ol class="agent-steps">
-        <li><b>TEDDY 설정 → AI 연결</b>에서 사용하는 AI에 로그인하세요.</li>
+        <li><b>TEDDY 설정 → AI 연결</b>에서 사용하는 AI에 로그인한 뒤 <b>연결</b>을 누르세요.</li>
         <li>AI 앱에 공문이나 업무 계획을 올리고 <b>“TEDDY에 일정 등록해 줘”</b>라고 말하세요.</li>
       </ol>
     </div>
@@ -203,7 +204,7 @@
       <p>TEDDY는 현직 교사가 업무 편의를 위해 개발한 프로그램으로서 브리티 메신저 개발사가 공식 제작 및 유지보수를 하지 않아요. TEDDY 오류 및 개선사항 문의는 하단의 '<a href="contact.html">개발자 문의</a>'를 눌러 알려주세요.</p>
     </details>
     <details><summary>Claude나 ChatGPT에게 말해서 일정을 넣을 수 있나요?</summary><p>네. 설정의 ‘AI 연결’에서 AI를 한 번 연결하면 같은 회사의 AI 앱(Claude 데스크톱 앱·Claude Code, ChatGPT(Codex) 앱, Gemini(Antigravity))도 함께 연결돼요. 연결한 AI에게 업무 계획이나 공문을 올리고 “TEDDY에 일정 등록해 줘”라고 말하면 일정이 TEDDY 달력에 들어와요. TEDDY가 꺼져 있어도 AI가 부르면 저절로 켜져요.</p></details>
-    <details><summary>1.2.0에서 무엇이 새로워졌나요?</summary><p>위쪽 <b>[테디 AI]</b>에 학사일정·업무계획 파일을 올리면 휴일(방학 포함)은 달력에 빨간 날로 표시하고 행사와 업무는 일정으로 등록해요. 공문처럼 정리되지 않은 자료는 <b>계획 초안</b>을 표로 받아 고친 뒤 등록할 수 있어요. 일정 편집 화면의 <b>[업무 시작]</b>은 연결한 AI 앱을 열고 그 업무를 함께 해 나갈 프롬프트를 입력창에 적어 두고, <b>알림</b>을 켜면 정한 때에 Windows 알림과 알림음으로 알려 줘요. 나라 공휴일도 달력에 표시돼요.</p></details>
+    <details><summary>테디 AI와 업무 시작은 어떻게 쓰나요?</summary><p>위쪽 <b>[테디 AI]</b>에 학사일정·업무계획 파일을 올리면 휴일(방학 포함)은 달력에 빨간 날로 표시하고 행사와 업무는 일정으로 등록해요. 공문처럼 정리되지 않은 자료는 <b>계획 초안</b>을 표로 받아 고친 뒤 등록할 수 있어요. 일정 편집 화면의 <b>[업무 시작]</b>은 구독 계정으로 연결하면 AI 앱을 열고, 그 외에는 복사할 프롬프트를 보여 줘요. <b>알림</b>을 켜면 정한 때에 Windows 알림과 알림음으로 알려 줘요. 나라 공휴일도 달력에 표시돼요.</p></details>
     <details><summary>TEDDY 이용료는 얼마인가요?</summary><p>TEDDY의 설치와 이용은 무료예요. 선택 기능인 AI 기능에 외부 구독 계정이나 API 키를 연결하면 해당 서비스의 요금이 별도로 적용될 수 있어요.</p></details>
     <details><summary>어떤 PC에서 쓸 수 있나요?</summary><p>Windows 10·11 64비트 PC에서 사용해요. 쪽지를 가져오려면 Brity 메신저 PC 프로그램을 실행하고 로그인해 주세요.</p></details>
     <details><summary>쪽지를 언제 가져오나요?</summary><p>처음에는 자동 동기화가 꺼져 있어요. ‘지금 동기화’를 누르면 열려 있는 Brity 창에서 쪽지를 읽어요. 설정에서 자동 동기화 시각을 정할 수도 있어요.</p></details>

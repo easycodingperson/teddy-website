@@ -55,7 +55,8 @@ h3 { font-size: 1.35rem }
 .hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(35px,5vw,84px);align-items:center;padding-block:clamp(54px,5.2vw,84px) clamp(68px,6.4vw,100px)}
 .audience{font-size:.91rem;font-weight:780;color:var(--green)}
 .audience{display:flex;align-items:center;gap:9px}
-.audience span{width:21px;height:2px;background:#6d8466}
+.audience img{width:clamp(90px,10vw,132px);height:auto;flex:none}
+.audience{gap:clamp(12px,2vw,22px);word-break:keep-all}
 
 .hero h1{letter-spacing:-.05em;font-size:clamp(3.05rem,5.25vw,5.05rem);font-weight:830;line-height:1.12;margin:22px 0 21px}
 .hero h1 em{font-style:normal;color:var(--green)}
@@ -152,7 +153,7 @@ mark { background: #f4dd9c; padding: 0 .1em; color: inherit; box-decoration-brea
 .week span:first-child { border-left: 0 }.week b { font: 600 1.45rem/1.25 var(--latin) }.week .chosen { background: var(--blue); color: white }.week small { font-size: .75rem; line-height: 1.2 }
 .result-line { padding-top: 14px; margin-top: 17px; border-top: 1px solid var(--line) }
 .result-line strong { margin-left: 10px; color: var(--ink) }
-.app-screen>a { display: block; padding: clamp(8px,2.8vw,40px); border: 1px solid #cfcec0; background: #e6e4d6 }
+.app-screen>div { display: block; padding: clamp(8px,2.8vw,40px); border: 1px solid #cfcec0; background: #e6e4d6 }
 .app-screen img { width: 100%; height: auto; box-shadow: 0 4px 15px #27282f26; border: 1px solid #bfbcaf }
 .feature-list { display: grid; grid-template-columns: repeat(3,1fr); gap: 30px; margin-top: 32px }
 .feature-list>div { border-top: 2px solid #323b48; padding-top: 15px }
@@ -327,9 +328,9 @@ kbd { border: 1px solid #a6a795; border-bottom-width: 2px; border-radius: 3px; p
 .guide-intro { padding-bottom:32px; border-bottom:2px solid #355a43 }
 .guide-intro h1 { font-size:clamp(2.15rem,4vw,3.65rem); margin:0 0 14px }
 .download-actions { display:flex; align-items:center; flex-wrap:wrap; gap:16px 24px; margin:24px 0 10px }
-.browser-note { display:grid; grid-template-columns:24px minmax(0,1fr); gap:2px 12px; align-items:center; margin:0; padding:12px 16px; border-inline-start:3px solid #ad751f; border-radius:0 8px 8px 0; background:#fbefd4; line-height:1.5; word-break:keep-all }
+.browser-note { display:grid; grid-template-columns:24px minmax(0,1fr); gap:2px 12px; align-items:center; margin:0; padding:14px 18px; border:1px solid #c7bfae; border-radius:12px; background:#fffcf5; line-height:1.5; word-break:keep-all }
 .browser-note::before { content:""; grid-row:span 2; width:24px; height:24px; background:url("media/chrome-logo.png") center / contain no-repeat }
-.browser-note strong { font-size:1.06rem }
+.browser-note strong { font-size:1.12rem; letter-spacing:-.025em }
 .browser-note span { grid-column:2; color:#a02625; font-size:1rem }
 .browser-note b { font-weight:750 }
 @media (max-width:600px) { .download-actions { flex-direction:column; align-items:flex-start } .browser-note { order:-1 } }
