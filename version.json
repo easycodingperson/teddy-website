@@ -1,7 +1,7 @@
 {
-  "version": "1.3.3",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.3.3/TEDDY-Setup-1.3.3.exe",
-  "sha256": "a153e38bf56dbf5184e198a62dacbeca0f8cf5d8caa01d41bb2c1e9570ac8121",
-  "size": 127372230,
-  "notes": "자동 업데이트가 설치 파일을 실행하지 못하던 문제를 고치고, 문제가 생기면 오류 메시지를 창으로 알려 드려요."
+  "version": "1.3.4",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.3.4/TEDDY-Setup-1.3.4.exe",
+  "sha256": "ed6b1aa501b5e253046963ea574262c9768db06769dcb14caa1e4fd3ce16fd6d",
+  "size": 127377387,
+  "notes": "일정 하나에 알림을 5개까지 걸 수 있고, 설정과 AI 연결 메뉴가 더 빨리 열려요."
 }
