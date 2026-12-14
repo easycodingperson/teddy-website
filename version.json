@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.4.1/TEDDY-Setup-1.4.1.exe",
-  "sha256": "8b062f37b3525b86c05296827f95c22884a3436e8afdeeaa04b6714582e1d99a",
-  "size": 127398726,
-  "notes": "매일 반복하는 일정, 백업 날짜, 알림과 관련된 오류를 고쳤어요."
+  "version": "1.4.2",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.4.2/TEDDY-Setup-1.4.2.exe",
+  "sha256": "4d06e5f4d2a41051008b1f897d85e4ba0d44e7ae49400faff09769607c27aea0",
+  "size": 127399031,
+  "notes": "자동 실행 설정을 찾기 쉽게 바꾸고, AI 없이 정리한 일정 제목을 짧게 다듬었어요."
 }
