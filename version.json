@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.4.0/TEDDY-Setup-1.4.0.exe",
-  "sha256": "9d8077c846e1e186ddf93764d08854eb4da801f1f3aa94029aa68ee6b645d732",
-  "size": 127394643,
-  "notes": "AI를 연결하지 않아도 쪽지에 적힌 장소, 반복 일정, 표로 정리된 일정을 더 정확하게 읽어 달력에 올려요."
+  "version": "1.4.1",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.4.1/TEDDY-Setup-1.4.1.exe",
+  "sha256": "8b062f37b3525b86c05296827f95c22884a3436e8afdeeaa04b6714582e1d99a",
+  "size": 127398726,
+  "notes": "매일 반복하는 일정, 백업 날짜, 알림과 관련된 오류를 고쳤어요."
 }
