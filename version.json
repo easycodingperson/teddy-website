@@ -1,7 +1,7 @@
 {
-  "version": "1.4.2",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.4.2/TEDDY-Setup-1.4.2.exe",
-  "sha256": "4d06e5f4d2a41051008b1f897d85e4ba0d44e7ae49400faff09769607c27aea0",
-  "size": 127399031,
-  "notes": "자동 실행 설정을 찾기 쉽게 바꾸고, AI 없이 정리한 일정 제목을 짧게 다듬었어요."
+  "version": "1.5.0",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.5.0/TEDDY-Setup-1.5.0.exe",
+  "sha256": "8cac7b52445ce7d26fcaa95f9bc2c9fae81c016586a1d0ee26bd3d5c6e4260e8",
+  "size": 127412110,
+  "notes": "바탕화면에 일정 위젯을 띄울 수 있어요(트레이 곰돌이를 오른쪽 클릭하거나 설정에서 켜기)."
 }
