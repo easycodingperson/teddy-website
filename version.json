@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.5.0/TEDDY-Setup-1.5.0.exe",
-  "sha256": "8cac7b52445ce7d26fcaa95f9bc2c9fae81c016586a1d0ee26bd3d5c6e4260e8",
-  "size": 127412110,
-  "notes": "바탕화면에 일정 위젯을 띄울 수 있어요(트레이 곰돌이를 오른쪽 클릭하거나 설정에서 켜기)."
+  "version": "1.6.0",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.6.0/TEDDY-Setup-1.6.0.exe",
+  "sha256": "e7bcb0ece93b1c72bb03a7515962f3652c4e0475a49f94f690618f354663d8d0",
+  "size": 127875809,
+  "notes": "위젯을 바탕화면에 고정하고, TEDDY 위쪽의 [위젯] 버튼으로 바로 켜고 끌 수 있어요."
 }
