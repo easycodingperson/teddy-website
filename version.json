@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.6.0/TEDDY-Setup-1.6.0.exe",
-  "sha256": "e7bcb0ece93b1c72bb03a7515962f3652c4e0475a49f94f690618f354663d8d0",
-  "size": 127875809,
-  "notes": "위젯을 바탕화면에 고정하고, TEDDY 위쪽의 [위젯] 버튼으로 바로 켜고 끌 수 있어요."
+  "version": "1.6.1",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.6.1/TEDDY-Setup-1.6.1.exe",
+  "sha256": "39dfd8e6918f29060a5b8e024127f13849ee2d1d45e718917b2b39503ab65322",
+  "size": 127876398,
+  "notes": "위젯을 켜면 바탕화면에 바로 보이고, TEDDY 창이 있는 모니터에 나와요."
 }
