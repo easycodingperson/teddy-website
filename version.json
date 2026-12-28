@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.6.1/TEDDY-Setup-1.6.1.exe",
-  "sha256": "39dfd8e6918f29060a5b8e024127f13849ee2d1d45e718917b2b39503ab65322",
-  "size": 127876398,
-  "notes": "위젯을 켜면 바탕화면에 바로 보이고, TEDDY 창이 있는 모니터에 나와요."
+  "version": "1.7.0",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.7.0/TEDDY-Setup-1.7.0.exe",
+  "sha256": "360a7aac6bb6675900ce54bc51904267138ab14a4553caffdaaaf1af84a2ac79",
+  "size": 128083159,
+  "notes": "일정 검색과 되돌리기가 생기고, 브리티 쪽지를 더 빠르고 정확하게 읽어요."
 }
