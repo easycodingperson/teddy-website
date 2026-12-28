@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.7.0/TEDDY-Setup-1.7.0.exe",
-  "sha256": "360a7aac6bb6675900ce54bc51904267138ab14a4553caffdaaaf1af84a2ac79",
-  "size": 128083159,
-  "notes": "일정 검색과 되돌리기가 생기고, 브리티 쪽지를 더 빠르고 정확하게 읽어요."
+  "version": "1.7.1",
+  "download": "https://github.com/easycodingperson/teddy-website/releases/download/v1.7.1/TEDDY-Setup-1.7.1.exe",
+  "sha256": "26328aa77f06c3377276a9c5a0cf5c452de0922ce98e86d2c730fd6fcbbaa6ac",
+  "size": 128082795,
+  "notes": "프로필 화면과 백업·초기화 창을 보기 좋게 정돈했어요."
 }
